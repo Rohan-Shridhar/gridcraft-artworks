@@ -1,0 +1,12 @@
+{
+  "format": "gridcraft-story",
+  "schemaVersion": 1,
+  "id": "walk",
+  "name": "walk",
+  "description": "",
+  "loop": true,
+  "defaultFrameDurationMs": 150,
+  "frames": [],
+  "createdAt": "2026-12-17T14:34:47.028Z",
+  "updatedAt": "2026-12-17T14:34:47.028Z"
+}
