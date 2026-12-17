@@ -1,0 +1,13 @@
+{
+  "format": "gridcraft-album",
+  "schemaVersion": 1,
+  "id": "2danimations-1",
+  "name": "2danimations-1",
+  "description": "",
+  "createdAt": "2026-12-17T14:32:58.293Z",
+  "updatedAt": "2026-12-17T14:32:58.293Z",
+  "createdWith": {
+    "name": "GridCraft",
+    "version": "4.0.0"
+  }
+}
